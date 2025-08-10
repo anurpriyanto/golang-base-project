@@ -3,7 +3,7 @@ package domain
 import (
 	"context"
 
-	"github.com/muhamadnirwansyah/authentication-service/dto"
+	"github.com/anurpriyanto/authentication-service/dto"
 )
 
 type SignUpService interface {

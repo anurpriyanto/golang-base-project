@@ -1,13 +1,13 @@
 package main
 
 import (
+	"github.com/anurpriyanto/authentication-service/internal/api"
+	"github.com/anurpriyanto/authentication-service/internal/config"
+	"github.com/anurpriyanto/authentication-service/internal/connection"
+	"github.com/anurpriyanto/authentication-service/internal/middleware"
+	"github.com/anurpriyanto/authentication-service/internal/repository"
+	"github.com/anurpriyanto/authentication-service/internal/service"
 	"github.com/gofiber/fiber/v2"
-	"github.com/muhamadnirwansyah/authentication-service/internal/api"
-	"github.com/muhamadnirwansyah/authentication-service/internal/config"
-	"github.com/muhamadnirwansyah/authentication-service/internal/connection"
-	"github.com/muhamadnirwansyah/authentication-service/internal/middleware"
-	"github.com/muhamadnirwansyah/authentication-service/internal/repository"
-	"github.com/muhamadnirwansyah/authentication-service/internal/service"
 )
 
 func main() {

@@ -1,0 +1,11 @@
+POST http://localhost:8888/v1/signup
+Content-Type: application/json
+
+{
+  "fullname": "anur priyanto",
+  "email": "anurevans@gmail.com",
+  "phone_number" : "085795767435",
+  "password" : "anur1234*"
+}
+
+###

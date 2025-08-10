@@ -6,9 +6,9 @@ import (
 
 	"strings"
 
+	"github.com/anurpriyanto/authentication-service/domain"
+	"github.com/anurpriyanto/authentication-service/dto"
 	"github.com/gofiber/fiber/v2"
-	"github.com/muhamadnirwansyah/authentication-service/domain"
-	"github.com/muhamadnirwansyah/authentication-service/dto"
 )
 
 func Authenticate(authService domain.AuthenticationService) fiber.Handler {

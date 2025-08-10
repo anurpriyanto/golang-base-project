@@ -3,9 +3,9 @@ package repository
 import (
 	"context"
 	"database/sql"
-
+	"github.com/anurpriyanto/authentication-service/domain"
 	"github.com/doug-martin/goqu/v9"
-	"github.com/muhamadnirwansyah/authentication-service/domain"
+	"log"
 )
 
 type accountRepository struct {
@@ -43,8 +43,13 @@ func (a *accountRepository) Save(ctx context.Context, account *domain.Account) e
 	}
 
 	account.ID = nextSequence
-	execute := a.db.Insert("accounts").Rows(account).Executor()
-	_, err = execute.ExecContext(ctx)
+
+	query, args, err := a.db.Insert("account").Rows(account).ToSQL()
+	if err != nil {
+		log.Printf("Error generating SQL: %v", err)
+	}
+	log.Printf("Executing SQL: %s with args: %v", query, args)
+
 	return err
 }
 

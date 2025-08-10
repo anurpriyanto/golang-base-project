@@ -7,9 +7,9 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/anurpriyanto/authentication-service/domain"
+	"github.com/anurpriyanto/authentication-service/dto"
 	"github.com/gofiber/fiber/v2"
-	"github.com/muhamadnirwansyah/authentication-service/domain"
-	"github.com/muhamadnirwansyah/authentication-service/dto"
 )
 
 type signUpApi struct {
@@ -65,7 +65,7 @@ func (s signUpApi) signUpNewAccount(ctx *fiber.Ctx) error {
 			return ctx.Status(http.StatusConflict).JSON(dto.NewResponseMessage("Email is already use !"))
 		}
 		/* fallback unknown error **/
-		return ctx.Status(http.StatusInternalServerError).JSON(dto.NewResponseMessage("Something went wrong !"))
+		return ctx.Status(http.StatusInternalServerError).JSON(dto.NewResponseMessage("Something went wrong when create account !"))
 	}
 
 	return ctx.Status(http.StatusOK).JSON(dto.NewResponseData[dto.SignUpResponse](res))

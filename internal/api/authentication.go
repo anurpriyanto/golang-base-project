@@ -6,9 +6,9 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/anurpriyanto/authentication-service/domain"
+	"github.com/anurpriyanto/authentication-service/dto"
 	"github.com/gofiber/fiber/v2"
-	"github.com/muhamadnirwansyah/authentication-service/domain"
-	"github.com/muhamadnirwansyah/authentication-service/dto"
 )
 
 type authenticationApi struct {

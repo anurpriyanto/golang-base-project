@@ -5,10 +5,10 @@ import (
 	"log/slog"
 	"time"
 
+	"github.com/anurpriyanto/authentication-service/domain"
+	"github.com/anurpriyanto/authentication-service/dto"
+	"github.com/anurpriyanto/authentication-service/internal/config"
 	"github.com/golang-jwt/jwt/v5"
-	"github.com/muhamadnirwansyah/authentication-service/domain"
-	"github.com/muhamadnirwansyah/authentication-service/dto"
-	"github.com/muhamadnirwansyah/authentication-service/internal/config"
 	"golang.org/x/crypto/bcrypt"
 )
 
